@@ -57,12 +57,12 @@ python diagnosis_rag.py \
     --input-file "./mkb10.xlsx" \
     --column "Название диагноза" \
     --index-file "./mkb_index.faiss" \
-    --batch-file "diagnoses.xlsx" \
-    --query-column "Query" \
-    --output-column "МКБ-10 топ-3" \
-    --top-n 3 \
+    --batch-file "patient_diagnoses.xlsx" \
+    --query-column "диагноз" \
+    --output-column "МКБ-10 топ-10" \
+    --top-n 10 \
     --format sentences \
-    "diagnoses.xlsx"
+    "patient_diagnoses.xlsx"
 ```
 
 ## 6. Только скоры (для анализа)
